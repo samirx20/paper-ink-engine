@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paper Ink Engine Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="controls">
+        <h1>Paper Ink Engine</h1>
+        <label>
+          Text
+          <input id="text" value="Ada Lovelace" />
+        </label>
+        <label>
+          Color
+          <input id="color" type="color" value="#0a1232" />
+        </label>
+        <label>
+          Mode
+          <select id="mode">
+            <option value="ink">Ink signature</option>
+            <option value="stamp">Round stamp</option>
+          </select>
+        </label>
+        <button id="render">Render</button>
+      </section>
+      <section class="preview">
+        <canvas id="canvas" width="600" height="360"></canvas>
+      </section>
+    </main>
+    <script type="module" src="./demo.js"></script>
+  </body>
+</html>
